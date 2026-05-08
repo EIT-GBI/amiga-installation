@@ -2,7 +2,7 @@
 
 Installs `amiga` into a local `.venv` using `uv`.
 
-### INSTALLATION
+# HOW TO INSTALL
 
 Clone the repo if needed:
 
@@ -27,13 +27,15 @@ source .venv/bin/activate
 uv run amiga --help
 ```
 
-## To check that the installation worked, you can run the command below. Then check the outputs in `test_data/amiga/data/` and `test_data/amiga/figures/` to see if the data was processed and the plots were generated correctly.
+## Check installation
+
+To check that the installation worked, you can run the command below. Then check the outputs in `test_data/amiga/data/` and `test_data/amiga/figures/` to see if the data was processed and the plots were generated correctly.
 
 ```bash
 bash test_amiga.sh
 ```
 
-### HOW TO RUN
+# HOW TO RUN
 
 ## 1. Prepare the data files for AMIGA using the `prepare_amiga_data.py` script. 
 
