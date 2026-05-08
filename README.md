@@ -42,13 +42,13 @@ bash test_amiga.sh
 AMIGA expects the data in a specific format, so this script takes care of the necessary transformations. If you have a folder with multiple files and want to process all of them, you can run it like this:
 
 ```bash
-python prepare_amiga_data.py --input-folder path/to/your/plate_reader_output_folder/
+python prepare_amiga_data.py --input_folder path/to/your/plate_reader_output_folder/
 ```
 
 If you want to process a single file from a folder of many, you can specify the file name:
 
 ```bash
-python prepare_amiga_data.py --input-file path/to/your/plate_reader_output_folder/your_file.csv
+python prepare_amiga_data.py --input_file path/to/your/plate_reader_output_folder/your_file.csv
 ```
 This outputs .tsv files in a newly created `data/` folder, which is one-up from your input folder. You can then use these .tsv files as input for AMIGA.
 
