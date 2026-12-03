@@ -68,10 +68,10 @@ amiga fit -i path/to/your/data/your_file.tsv
 This does the fancy curve fitting of the data. If you want to see plots of the fitted curves do:
 
 ```bash
-amige summarize -i path/to/your/data/
+amiga summarize -i path/to/your/data/
 ```
 Or for a single file:
 
 ```bash
-amige summarize -i path/to/your/data/your_file.tsv --plot
+amiga summarize -i path/to/your/data/your_file.tsv --plot
 ``` 
